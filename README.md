@@ -38,7 +38,7 @@ Code
 
 ## ▶️ Vídeo Pitch Técnico
 Demonstração do aplicativo e explicação técnica (até 5 minutos).  
-👉 
+Link: https://www.youtube.com/watch?si=X14XEWc_9Nv7PrtM&v=ms1Ij9uJRCg&feature=youtu.be
 
 ---
 
@@ -56,6 +56,7 @@ Execute o aplicativo:
 
 bash
 flutter run
+
 👨‍💻 Integrantes da Equipe
 LEONARDO BUENO PALUDETTO – RM: 551776
 
